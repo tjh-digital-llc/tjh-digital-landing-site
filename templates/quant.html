@@ -1,0 +1,50 @@
+<section id="architecture">
+  <div class="shell">
+
+    <h2 class="section-title">Inside a quant simulation platform</h2>
+    <p class="section-subtitle">
+      Explore how market data moves from the IBKR simulation gateway through signal processing, monitoring, and replay.
+    </p>
+
+    <div class="arch-card">
+      <div class="arch-placeholder"><a href="/tjh_platform_offering.svg" aria-label="Open the full-size architecture diagram">
+        <img
+          src="/tjh_platform_offering.svg"
+          alt="TJH Digital Architecture Diagram"
+          loading="lazy" width="1100" height="300"
+        /></a>
+      </div>
+
+      <div class="arch-flow">
+        <strong>Data Flow:</strong>
+        Market data is ingested from the IBKR simulation environment into Kafka event streams.
+        The AI signal engine processes this data to generate simulated trading signals,
+        which are routed through the IBKR simulation gateway for execution modeling.
+        Redis maintains real-time state and positions, while Elasticsearch captures
+        logs and metrics for monitoring, replay, and analysis.
+      </div>
+
+      <p class="arch-disclaimer">
+        Our quant simulation systems are built strictly for research, simulation, and educational purposes.
+      </p>
+    </div>
+  </div>
+</section>
+<section id="pricing">
+  <div class="shell">
+    <h2>Quantitative engineering pricing</h2>
+    <div class="plans">
+      <article class="plan">
+        <h3>Engineering and architecture consulting</h3>
+        <p class="rate">From <strong>$150</strong>/hour</p>
+        <p>For architecture reviews, market-data integrations, simulation design, and focused engineering work.</p>
+      </article>
+      <article class="plan">
+        <h3>Custom quant platforms</h3>
+        <p><strong>Priced by scope</strong></p>
+        <p>For end-to-end research platforms, paper-trading infrastructure, and ongoing maintenance. After a discovery call, we’ll propose deliverables, milestones, and pricing. Cloud infrastructure and market-data fees are quoted separately.</p>
+        <a class="pill" href="/services/quantitative-engineering/#contact">Request a project estimate →</a>
+      </article>
+    </div>
+  </div>
+</section>

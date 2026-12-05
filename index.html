@@ -1,184 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>TJH Digital | Mobile Apps, AI Systems &amp; Quant Engineering</title>
-
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Hire TJH Digital to build iOS and Android apps, AI workflows, multi-agent systems, and quant research platforms. Explore PrayerWeb, TradingAssist, and OnlyQQQ." />
-
-  <meta name="robots" content="index,follow" />
-
-
-  <link rel="stylesheet" href="/studio.css">
-</head>
-<body><a class="skip" href="#content">Skip to content</a>
-<div class="page">
-  <header><nav class="shell nav" aria-label="Main navigation">
-    <a class="brand" href="/" aria-label="TJH Digital home"><i aria-hidden="true"></i>TJH<span>Digital</span></a>
-    <div class="nav-links"><a href="#products">Our work</a><a href="#what-we-build">Services</a><a href="#pricing">Pricing</a></div>
-    <a class="pill" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
-  </nav></header>
-  <main id="content">
-    <section class="shell hero">
-      <div class="hero-copy">
-        <p class="kicker">Independent software studio</p>
-        <h1>Mobile apps.<br>AI systems.<br><em>Quant platforms.</em></h1>
-        <p class="intro">We design, build, and run software for teams launching a product or changing the way they work.</p>
-        <div class="actions"><a class="pill" href="#contact">Discuss your project <span aria-hidden="true">↗</span></a><a class="under" href="#products">Explore our work ↓</a></div>
-      </div>
-      <img class="hero-art" src="assets/studio-loop.jpg" alt="" width="1200" height="900" fetchpriority="high">
-    </section>
-    <section id="products"><div class="shell">
-      <h2 class="section-title">Selected work</h2>
-      <div class="card-grid">
-        <article class="card"><div class="poster prayer" aria-hidden="true"><img src="assets/prayerweb-home.jpg" alt="" loading="lazy"><img src="assets/prayerweb-campaigns.jpg" alt="" loading="lazy"></div><h3>PrayerWeb</h3><p>A Catholic prayer community where members share requests, join campaigns, and record the Hail Mary in English or Malayalam.</p><a href="https://theprayerweb.com/">Visit PrayerWeb ↗</a></article>
-        <article class="card"><div class="poster trading" aria-hidden="true"><span>Trading<i>Assist</i></span></div><h3>TradingAssist</h3><p>A market research platform that brings AI-assisted analysis, pattern detection, and technical indicators into a trader’s workflow.</p><a href="https://tradingassist.ai/">Explore TradingAssist ↗</a></article>
-        <article class="card"><div class="poster qqq" aria-hidden="true"><span>QQQ</span></div><h3>OnlyQQQ <small>In development</small></h3><p>A mobile research app focused on QQQ, with signal alerts, quantitative indicators, and a paper-trading account for testing ideas.</p><a href="mailto:contact@tjh-digital.com?subject=OnlyQQQ%20launch%20updates">Ask about OnlyQQQ ↗</a></article>
-      </div>
-    </div></section>
-<section id="what-we-build"><div class="shell">
-      <h2 class="section-title">Engineering services</h2>
-      <div class="service-list">
-        <article><h3>Mobile apps</h3><p>Launch on iOS and Android with account management, notifications, backend APIs, and a release process your team can maintain.</p></article>
-        <article><h3>Applied AI</h3><p>Add a specific capability to your product, such as transcribing multilingual audio. We evaluate models on representative inputs and design for cases where a model is uncertain.</p></article>
-        <article><h3>Multi-agent systems</h3><p>Give a research or operations workflow a sequence of specialist agents. We define each agent’s tools, how results pass between steps, and where a person reviews the output.</p></article>
-        <article><h3>Quantitative platforms</h3><p>Bring market data, signal research, paper trading, and monitoring into one system. <a href="#architecture">See a simulation architecture ↓</a></p></article>
-      </div>
-    </div></section>
-
-    <section id="architecture">
-  <div class="shell">
-
-    <h2 class="section-title">Inside a quant simulation platform</h2>
-    <p class="section-subtitle">
-      Explore how market data moves from the IBKR simulation gateway through signal processing, monitoring, and replay.
-    </p>
-
-    <div class="arch-card">
-      <div class="arch-placeholder"><a href="tjh_platform_offering.svg" aria-label="Open the full-size architecture diagram">
-        <img
-          src="tjh_platform_offering.svg"
-          alt="TJH Digital Architecture Diagram"
-          loading="lazy" width="1100" height="300"
-        /></a>
-      </div>
-
-      <div class="arch-flow">
-        <strong>Data Flow:</strong>
-        Market data is ingested from the IBKR simulation environment into Kafka event streams.
-        The AI signal engine processes this data to generate simulated trading signals,
-        which are routed through the IBKR simulation gateway for execution modeling.
-        Redis maintains real-time state and positions, while Elasticsearch captures
-        logs and metrics for monitoring, replay, and analysis.
-      </div>
-
-      <p class="arch-disclaimer">
-        Our quant simulation systems are built strictly for research, simulation, and educational purposes.
-      </p>
-    </div>
-  </div>
-</section>
-    <section id="pricing">
-      <div class="shell">
-        <h2 class="section-title">Quant platform pricing</h2>
-
-        <div class="pricing-grid">
-          <div class="pricing-card featured">
-            <div class="pricing-title">Simulation platform setup</div>
-            <div class="pricing-price">$3,500<span> one-time</span></div>
-            <ul class="pricing-list">
-              <li><span>IBKR simulation gateway provisioning</span></li>
-              <li><span>Kafka alert & event pipelines</span></li>
-              <li><span>Position & risk monitoring services</span></li>
-              <li><span>Kibana, Elasticsearch & FluentD Integrations</span></li>
-              <li><span>Dashboards, ML Research</span></li>
-              <li><span>AI signal simulation service</span></li>
-            </ul>
-          </div>
-
-          <div class="pricing-card">
-            <div class="pricing-title">Setup plus signals &amp; automation</div>
-            <div class="pricing-price">$6,500<span> one-time</span></div>
-            <ul class="pricing-list">
-              <li><span>Discord service integration</span></li>
-              <li><span>Twitter service integration</span></li>
-              <li><span>Single scanner service</span></li>
-              <li><span>One paper trading algorithm</span></li>
-            </ul>
-          </div>
-
-          <div class="pricing-card">
-            <div class="pricing-title">Platform Maintenance</div>
-            <div class="pricing-price">$350<span> / month</span></div>
-            <ul class="pricing-list">
-              <li><span>VM health monitoring</span></li>
-              <li><span>Kafka & Redis uptime</span></li>
-              <li><span>Log rotation & housekeeping</span></li>
-            </ul>
-          </div>
-
-          <div class="pricing-card">
-            <div class="pricing-title">Custom Strategy Engineering And Consulting</div>
-            <div class="pricing-price">$150<span> / hour</span></div>
-            <ul class="pricing-list">
-              <li><span>Custom entry/exit simulation rules</span></li>
-              <li><span>Multi-timeframe signal logic</span></li>
-              <li><span>Options & derivatives simulation logic</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="cta-section">
-      <div class="shell">
-        <div class="cta-inner">
-          <div>
-            <h2>Tell us about your project</h2>
-            <p>
-              What should the software do, who will use it, and what do you need help with? Share a target date or budget if you have one.
-            </p>
-            <div class="contact-card">
-              <div class="contact-line"><span>Email:</span> <a class="contact-email" href="mailto:contact@tjh-digital.com">contact@tjh-digital.com</a></div>
-              <div class="contact-line"><span>Availability:</span> Global, remote-first delivery</div>
-              <div class="contact-line"><span>Response:</span> 1-2 business days</div>
-            </div>
-          </div>
-          <div>
-            <form class="form" name="contact" method="POST" action="thank-you.html" data-netlify="true" data-netlify-honeypot="bot-field">
-              <input type="hidden" name="form-name" value="contact" />
-              <input type="hidden" name="bot-field" />
-              <div class="form-row">
-                <input aria-label="Your name" class="input" name="name" placeholder="Your name" required />
-                <input class="input" type="email" aria-label="Work email" name="email" placeholder="Work email" required />
-              </div>
-              <div class="form-row">
-                <input class="input" name="company" aria-label="Company (optional)" placeholder="Company (optional)" />
-                <input class="input" name="role" aria-label="Role (optional)" placeholder="Role (optional)" />
-              </div>
-              <textarea class="textarea" name="message" aria-label="Project description" placeholder="Describe your app, AI workflow, or quant platform." required></textarea>
-              <button class="pill" type="submit">Send project inquiry</button>
-              <div class="form-helper">By submitting, you agree to be contacted by TJH Digital.</div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-  <footer>
-    <div class="shell">
-      <a class="brand" href="/">TJH<span>Digital</span></a><div class="footer-disclaimer">
-        <strong>Regulatory Disclaimer:</strong> TJH Digital is a software engineering and quantitative trading
-        infrastructure consulting firm. We do not provide investment advice, trading recommendations,
-        portfolio management, or execute trades on behalf of clients. Our quant simulation systems are built strictly for
-        paper trading, research, market simulation, and educational purposes. Any transition to live trading,
-        brokerage connectivity, and capital deployment is solely the responsibility of the client.
-      </div>
-    </div>
-  </footer>
-
-</div>
-</body>
-</html>
+<section class="shell hero"><div>
+<p class="kicker">US-based AI engineering consultancy</p>
+<h1>Engineering Intelligence. <em>Delivering Results.</em></h1>
+<p class="intro">Production-grade AI systems, intelligent automation and scalable software architecture — built for businesses that need more than a prototype.</p>
+<div class="actions"><a class="pill" href="#contact">Book a Free Discovery Call ↗</a><a class="under" href="#products">Explore Our Products ↓</a></div></div>
+<figure class="system"><img class="hero-art" src="/assets/studio-loop.webp" alt="" width="1200" height="900" fetchpriority="high">
+<figcaption>Data pipeline <span>→</span> Agent workflow <span>→</span> Human review</figcaption></figure></section>
+<section class="band"><div class="shell offer"><div><p class="kicker">Monthly consulting</p><h2>Fractional AI engineering and architecture</h2></div>
+<div><p>TJH Digital helps startups and enterprises design, build and deploy intelligent software systems through hands-on engineering, architecture consulting and flexible fractional engagements.</p>
+<a class="under" href="/services/fractional-ai/">Compare monthly engagements →</a></div></div></section>
+<section id="what-we-build"><div class="shell"><h2>Core engineering services</h2><div class="services-grid">{{service_cards}}</div></div></section>
+<section id="products"><div class="shell"><h2>Products we build and operate</h2><div class="card-grid">
+<article class="card"><div class="poster trading"><img src="/assets/tradingassist.jpg" width="375" height="812" loading="lazy" alt="TradingAssist mobile research interface with example data"></div><h3>TradingAssist.ai</h3><p>The HOZ multi-agent engine brings price action, indicators, and live market conditions into a single research workflow. Event-driven data processing supports quantitative analysis as markets change.</p><a href="https://tradingassist.ai/">Explore TradingAssist ↗</a></article>
+<article class="card"><div class="poster prayer"><img src="/assets/prayerweb-home.jpg" width="360" height="640" loading="lazy" alt="The Prayer Web home screen"><img src="/assets/prayerweb-campaigns.jpg" width="360" height="640" loading="lazy" alt="Community prayer campaigns"></div><h3>The Prayer Web</h3><p>Members record prayers in English or Malayalam and join community campaigns. Speech recognition, private audio processing, and verification connect each accepted recording to a prayer record.</p><a href="https://theprayerweb.com/">Visit PrayerWeb ↗</a></article>
+<article class="card"><div class="poster qqq"><img src="/assets/onlyqqq.jpg" loading="lazy" width="400" height="870" alt="OnlyQQQ mobile app in preview mode with sample data"></div><h3>OnlyQQQ <small>In development</small></h3><p>A QQQ-focused mobile research app with signal alerts, VWAP and technical indicators. Its paper-trading flow previews simulated orders and tracks positions and fills.</p><a href="mailto:contact@tjh-digital.com?subject=OnlyQQQ%20launch%20updates">Ask about OnlyQQQ ↗</a></article>
+</div></div></section>
+<section id="technology"><div class="shell"><h2>Technology expertise</h2><div class="disciplines">
+<article><h3>Applications &amp; APIs</h3><p>Python, FastAPI, Java, Spring Boot, TypeScript, React</p></article>
+<article><h3>AI &amp; orchestration</h3><p>LangGraph, LangChain, OpenAI, Azure OpenAI, Anthropic, PyTorch</p></article>
+<article><h3>Data &amp; streaming</h3><p>PostgreSQL, TimescaleDB, Redis, Kafka, OpenSearch</p></article>
+<article><h3>Cloud &amp; delivery</h3><p>Docker, AWS, Azure</p></article></div></div></section>
+<section id="about"><div class="shell offer"><div><p class="kicker">Why TJH Digital LLC</p><h2>Architecture and implementation, together.</h2></div><div>
+<p>Work directly with the engineer who reviews your architecture, writes the integration, and explains the tradeoffs. We bring enterprise software experience and the practical perspective of running our own products.</p>
+<p>We agree on access boundaries, evaluation criteria, and failure handling before rollout. Choose a focused review, a scoped build, or recurring monthly engineering support.</p></div></div></section>
+{{quant}}
+{{form}}

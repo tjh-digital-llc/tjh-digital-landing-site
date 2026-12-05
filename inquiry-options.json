@@ -1,0 +1,4 @@
+{
+  "budgets": ["Under $2,000", "$2,000–$5,000", "$5,000–$10,000", "$10,000+", "Recurring monthly engagement"],
+  "models": ["AI Architecture Advisory", "Fractional AI Engineer", "Fractional AI Architect", "Custom Engineering", "Help me choose"]
+}

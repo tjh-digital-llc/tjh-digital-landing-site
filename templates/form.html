@@ -1,0 +1,13 @@
+<section id="contact"><div class="shell cta-inner"><div><p class="kicker">Discovery call</p><h2>Tell us what you’re building.</h2>
+<p>Share a few details. We’ll review the fit and reply by email to arrange a free discovery call, usually within 1–2 business days.</p>
+<a href="mailto:contact@tjh-digital.com">contact@tjh-digital.com</a></div>
+<form class="form" method="post" action="/api/inquiry" id="inquiry">
+<div class="form-row"><label>Full name<input name="name" autocomplete="name" maxlength="120" required></label><label>Business email<input type="email" name="email" autocomplete="email" maxlength="254" required></label></div>
+<div class="form-row"><label>Company name<input name="company" autocomplete="organization" maxlength="160" required></label><label>Website (optional)<input type="url" name="website" autocomplete="url" placeholder="https://" maxlength="500"></label></div>
+<label>Consulting service<select name="service" required>{{services}}</select></label>
+<div class="form-row"><label>Estimated budget<select name="budget" required>{{budgets}}</select></label><label>Preferred engagement<select name="model" required>{{models}}</select></label></div>
+<label>Project description<textarea name="message" required minlength="10" maxlength="5000" rows="4" placeholder="What are you building, and where would engineering support help?"></textarea></label>
+<label hidden>Leave this blank<input name="bot-field" tabindex="-1" autocomplete="off"></label>
+<p class="form-helper">We use these details to respond to your inquiry. <a href="/privacy/">Privacy policy</a></p>
+<button class="pill" type="submit">Request my discovery call ↗</button><p role="status" aria-live="polite" class="status"></p>
+</form></div></section>
