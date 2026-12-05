@@ -2,815 +2,43 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-
-  <!-- ✅ LEGALLY SANITIZED TITLE -->
   <title>TJH Digital | Mobile Apps, AI Systems &amp; Quant Engineering</title>
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <!-- ✅ LEGALLY SANITIZED META DESCRIPTION -->
   <meta name="description" content="Hire TJH Digital to build iOS and Android apps, AI workflows, multi-agent systems, and quant research platforms. Explore PrayerWeb, TradingAssist, and OnlyQQQ." />
 
   <meta name="robots" content="index,follow" />
 
 
-  <style>
-    :root {
-      --bg: #05060a;
-      --bg-alt: #0b0d15;
-      --card: #111320;
-      --accent: #3fd0ff;
-      --accent-soft: rgba(63, 208, 255, 0.12);
-      --accent-gold: #f5c86a;
-      --text: #f5f7ff;
-      --muted: #9aa0b8;
-      --border: #1d2133;
-      --danger: #ff5c7a;
-      --shadow-soft: 0 24px 60px rgba(0, 0, 0, 0.7);
-      --radius-lg: 18px;
-      --radius-xl: 24px;
-      --radius-pill: 999px;
-      --max-width: 1160px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background: radial-gradient(circle at top, #191b2c 0, #05060a 55%);
-      color: var(--text);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
-        "Segoe UI", sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-      border-radius: var(--radius-lg);
-    }
-
-    .page {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .shell {
-      width: 100%;
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: linear-gradient(to bottom, rgba(5, 6, 10, 0.97), rgba(5, 6, 10, 0.85), transparent);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.03);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 16px 0;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-size: 0.85rem;
-    }
-
-    .brand-logo {
-      width: 32px;
-      height: 32px;
-      border-radius: 12px;
-      background: radial-gradient(circle at 20% 0%, #3fd0ff 0, #171c3b 40%, #05060a 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 0 24px rgba(63, 208, 255, 0.5);
-      font-size: 0.9rem;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-    }
-
-    .nav-cta {
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
-      border: 1px solid rgba(63, 208, 255, 0.5);
-      font-size: 0.85rem;
-      background: radial-gradient(circle at top left, rgba(63, 208, 255, 0.2), transparent);
-    }
-
-    main {
-      flex: 1;
-      padding-bottom: 64px;
-    }
-
-    section {
-      padding: 56px 0;
-    }
-
-    .hero {
-      padding-top: 32px;
-      padding-bottom: 40px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-      gap: 40px;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      border: 1px solid rgba(63, 208, 255, 0.4);
-      background: rgba(5, 8, 20, 0.7);
-      color: var(--accent);
-      font-size: 0.75rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-
-    .eyebrow-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 10px rgba(63, 208, 255, 0.8);
-    }
-
-    .hero h1 {
-      font-size: clamp(2.3rem, 4vw, 3.1rem);
-      line-height: 1.1;
-      margin-bottom: 16px;
-    }
-
-    .gradient-text {
-      background: linear-gradient(120deg, #3fd0ff, #f5c86a);
-      -webkit-background-clip: text;
-      color: transparent;
-    }
-
-    .hero-subtitle {
-      color: var(--muted);
-      font-size: 0.98rem;
-      max-width: 34rem;
-      margin-bottom: 24px;
-    }
-
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 26px;
-    }
-
-    .hero-badge {
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      background: rgba(11, 13, 21, 0.9);
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .hero-ctas {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      margin-bottom: 18px;
-    }
-
-    .btn-primary {
-      padding: 11px 20px;
-      border-radius: var(--radius-pill);
-      border: none;
-      background: linear-gradient(135deg, #3fd0ff, #2a9dff);
-      color: #05060a;
-      font-weight: 600;
-      font-size: 0.9rem;
-      cursor: pointer;
-      box-shadow: 0 14px 35px rgba(63, 208, 255, 0.45);
-    }
-
-    .btn-primary:hover {
-      filter: brightness(1.06);
-    }
-
-    .btn-ghost {
-      padding: 10px 16px;
-      border-radius: var(--radius-pill);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      background: rgba(7, 8, 16, 0.7);
-      color: var(--muted);
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-
-    .btn-ghost span {
-      opacity: 0.8;
-    }
-
-    .hero-footnote {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .hero-visual {
-      border-radius: var(--radius-xl);
-      background: radial-gradient(circle at top left, rgba(63, 208, 255, 0.17), rgba(5, 6, 10, 0.9)),
-                  radial-gradient(circle at bottom right, rgba(245, 200, 106, 0.16), rgba(5, 6, 10, 1));
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      padding: 20px;
-      box-shadow: var(--shadow-soft);
-      position: relative;
-      overflow: hidden;
-      min-height: 270px;
-    }
-
-    .hero-visual-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
-
-    .hero-visual-pill {
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      background: rgba(5, 7, 16, 0.7);
-      border: 1px solid rgba(63, 208, 255, 0.4);
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-    }
-
-    .hero-visual-diagram {
-      border-radius: 18px;
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      background: rgba(4, 5, 14, 0.9);
-      padding: 16px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .diagram-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px;
-      font-size: 0.7rem;
-    }
-
-    .diagram-node {
-      border-radius: 999px;
-      padding: 6px 10px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: radial-gradient(circle at top left, rgba(63, 208, 255, 0.2), rgba(5, 6, 12, 0.96));
-      text-align: center;
-      color: var(--muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .diagram-node.highlight {
-      border-color: rgba(245, 200, 106, 0.8);
-      color: #fef5dd;
-    }
-
-    .diagram-footer {
-      margin-top: 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
-
-    .diagram-dots {
-      display: flex;
-      gap: 6px;
-    }
-
-    .diagram-dot {
-      width: 5px;
-      height: 5px;
-      border-radius: 999px;
-      background: rgba(63, 208, 255, 0.4);
-    }
-
-    .diagram-dot.primary {
-      background: #3fd0ff;
-      box-shadow: 0 0 10px rgba(63, 208, 255, 0.9);
-    }
-
-    .section-label {
-      font-size: 0.75rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-
-    .section-title {
-      font-size: 1.6rem;
-      margin-bottom: 10px;
-    }
-
-    .section-subtitle {
-      color: var(--muted);
-      font-size: 0.95rem;
-      max-width: 34rem;
-      margin-bottom: 24px;
-    }
-
-    .split {
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-      gap: 32px;
-      align-items: flex-start;
-    }
-
-    .pills-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 8px;
-    }
-
-    .pill {
-      font-size: 0.75rem;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      color: var(--muted);
-    }
-
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 20px;
-    }
-
-    .card {
-      background: var(--card);
-      border-radius: var(--radius-lg);
-      padding: 18px 18px 16px;
-      border: 1px solid var(--border);
-      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
-      font-size: 0.9rem;
-    }
-
-    .card h3 {
-      font-size: 0.95rem;
-      margin-bottom: 4px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-bottom: 10px;
-    }
-
-    .card-tag {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .card-list {
-      list-style: none;
-      padding-left: 0;
-      margin: 8px 0 0;
-      font-size: 0.84rem;
-      color: var(--muted);
-    }
-
-    .card-list li::before {
-      content: "• ";
-      color: var(--accent);
-      margin-right: 2px;
-    }
-
-    .arch-card {
-      background: radial-gradient(circle at top left, rgba(63, 208, 255, 0.18), rgba(11, 13, 21, 0.98));
-      border-radius: var(--radius-xl);
-      border: 1px solid rgba(63, 208, 255, 0.35);
-      padding: 18px 18px 16px;
-      box-shadow: var(--shadow-soft);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .arch-placeholder {
-      border-radius: 18px;
-      border: 1px dashed rgba(204, 214, 255, 0.35);
-      background: radial-gradient(circle at top, rgba(63, 208, 255, 0.16), rgba(5, 6, 12, 0.9));
-      padding: 16px;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    .arch-badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    .arch-pill {
-      padding: 4px 9px;
-      border-radius: var(--radius-pill);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      font-size: 0.72rem;
-      color: var(--muted);
-      background: rgba(5, 6, 12, 0.9);
-    }
-
-    .arch-flow {
-      margin-top: 8px;
-      font-size: 0.78rem;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 22px;
-    }
-
-    .pricing-card {
-      background: var(--card);
-      border-radius: var(--radius-xl);
-      border: 1px solid var(--border);
-      padding: 18px 18px 16px;
-      box-shadow: var(--shadow-soft);
-      font-size: 0.9rem;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .pricing-card.featured {
-      border-color: rgba(63, 208, 255, 0.7);
-      box-shadow: 0 22px 60px rgba(63, 208, 255, 0.35);
-      background: radial-gradient(circle at top left, rgba(63, 208, 255, 0.22), rgba(11, 13, 21, 0.98));
-    }
-
-    .pricing-pill {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-
-    .pricing-title {
-      font-size: 1.05rem;
-      margin-bottom: 6px;
-    }
-
-    .pricing-price {
-      font-size: 1.4rem;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .pricing-price span {
-      font-size: 0.8rem;
-      font-weight: 400;
-      color: var(--muted);
-      margin-left: 4px;
-    }
-
-    .pricing-desc {
-      font-size: 0.84rem;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-
-    .pricing-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .pricing-list li {
-      margin-bottom: 4px;
-      display: flex;
-      align-items: flex-start;
-      gap: 6px;
-    }
-
-    .pricing-dot {
-      margin-top: 5px;
-      width: 4px;
-      height: 4px;
-      border-radius: 999px;
-      background: var(--accent);
-      flex-shrink: 0;
-    }
-
-    .pill-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 0.78rem;
-      margin-top: 8px;
-    }
-
-    .segment-card {
-      background: var(--card);
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border);
-      padding: 14px 14px 12px;
-      font-size: 0.84rem;
-      color: var(--muted);
-    }
-
-    .segment-title {
-      font-size: 0.9rem;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
-
-    .cta-section {
-      padding: 52px 0;
-    }
-
-    .cta-inner {
-      background: radial-gradient(circle at top left, rgba(63, 208, 255, 0.18), rgba(11, 13, 21, 0.98));
-      border-radius: var(--radius-xl);
-      border: 1px solid rgba(63, 208, 255, 0.45);
-      padding: 26px 22px 20px;
-      box-shadow: var(--shadow-soft);
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-      gap: 24px;
-      align-items: flex-start;
-    }
-
-    .cta-inner h2 {
-      font-size: 1.5rem;
-      margin-bottom: 6px;
-    }
-
-    .cta-inner p {
-      color: var(--muted);
-      font-size: 0.92rem;
-      max-width: 26rem;
-      margin-bottom: 14px;
-    }
-
-    .cta-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
-    .cta-note {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .contact-card {
-      background: rgba(5, 7, 16, 0.94);
-      border-radius: var(--radius-lg);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      padding: 14px 16px;
-      font-size: 0.84rem;
-    }
-
-    .contact-line {
-      margin-bottom: 6px;
-    }
-
-    .contact-line span {
-      color: var(--muted);
-    }
-
-    .contact-email {
-      color: var(--accent);
-      font-weight: 500;
-      word-break: break-all;
-    }
-
-    .form {
-      margin-top: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .form-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .input,
-    .textarea {
-      background: rgba(5, 7, 16, 0.95);
-      border-radius: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      padding: 8px 10px;
-      color: var(--text);
-      font-size: 0.85rem;
-      width: 100%;
-    }
-
-    .input::placeholder,
-    .textarea::placeholder {
-      color: rgba(154, 160, 184, 0.9);
-    }
-
-    .textarea {
-      min-height: 80px;
-      resize: vertical;
-    }
-
-    .form-helper {
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
-
-    footer {
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-      padding: 16px 0 22px;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .footer-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a {
-      color: var(--muted);
-    }
-
-    .footer-links a:hover {
-      color: var(--accent);
-    }
-
-    .footer-disclaimer {
-      max-width: 460px;
-    }
-
-    @media (max-width: 960px) {
-      .hero-grid,
-      .split,
-      .cta-inner {
-        grid-template-columns: minmax(0, 1fr);
-      }
-      .hero {
-        padding-top: 16px;
-      }
-      .hero-grid {
-        gap: 30px;
-      }
-      .hero-visual {
-        order: -1;
-      }
-      .pricing-grid,
-      .card-grid {
-        grid-template-columns: minmax(0, 1fr);
-      }
-    }
-
-    @media (max-width: 720px) {
-      .nav-links {
-        display: none;
-      }
-      .shell {
-        padding: 0 16px;
-      }
-      section {
-        padding: 42px 0;
-      }
-      .cta-inner {
-        padding: 20px 16px 16px;
-      }
-    }
-      section[id] {scroll-margin-top: 70px}
-    .hero {padding: clamp(32px,6vw,88px) 0}
-    .showcase {margin:0;background:linear-gradient(130deg,#10262b,#16202e 55%,#252332);border:1px solid var(--border);border-radius:22px;overflow:hidden}
-    .screens {display:flex;align-items:flex-start;justify-content:center;gap:5%;padding:24px 20px 0;height:clamp(210px,26vw,310px);overflow:hidden}
-    .screens img {width:38%;height:auto;border:3px solid #20252d;border-radius:16px}
-    .screens img:last-child {margin-top:24px}
-    figcaption {position:relative;background:#10181e;padding:12px 20px;color:#b9c4cb;font-size:.85rem}
-    figcaption a,.card a,.service-list a {color:var(--accent);text-decoration:underline;text-underline-offset:4px}
-    .service-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin-top:24px}
-    .service-list article {padding-top:15px;border-top:1px solid var(--border)}
-    .service-list p {color:var(--muted);margin-top:4px}
-    .card h3 {font-size:1.3rem}
-    .card p {font-size:1rem}
-    @media(max-width:720px){
-      .nav {flex-wrap:wrap;gap:8px;padding:8px 0}
-      .nav-links {display:flex;flex-wrap:wrap;gap:12px;font-size:.8rem}
-      .nav-cta {padding:4px 9px}
-      .service-list {grid-template-columns:1fr}
-      section[id] {scroll-margin-top:104px}
-    }
-  </style>
+  <link rel="stylesheet" href="/studio.css">
 </head>
-<body>
+<body><a class="skip" href="#content">Skip to content</a>
 <div class="page">
-
-  <!-- HEADER / NAV -->
-  <header>
-    <div class="shell">
-      <nav class="nav">
-        <div class="brand">
-          <div class="brand-logo">tjH</div>
-          <div>TJH DIGITAL</div>
-        </div>
-        <div class="nav-links">
-          <a href="#what-we-build">Services</a>
-          <a href="#products">Products</a>
-          <a href="#pricing">Quant pricing</a>
-          <a href="#contact" class="nav-cta">Start a project</a>
-        </div>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-
-    <section class="hero">
-      <div class="shell hero-grid">
-        <div>
-          <h1>Mobile apps, AI systems <span class="gradient-text">and quant platforms.</span></h1>
-          <p class="hero-subtitle">TJH Digital builds software for teams with a product to launch or a workflow to improve. We design the app, build the services behind it, and help you run it after launch.</p>
-          <div class="hero-ctas">
-            <a class="btn-primary" href="#contact">Discuss your project</a>
-            <a class="btn-ghost" href="#products">Explore our products</a>
-          </div>
-        </div>
-        <figure class="showcase">
-          <div class="screens"><img src="assets/prayerweb-home.jpg" alt="PrayerWeb mobile Home screen" width="360" height="640"><img src="assets/prayerweb-campaigns.jpg" alt="Prayer campaigns in the Android app" width="360" height="640"></div>
-          <figcaption><a href="https://theprayerweb.com/">PrayerWeb ↗</a> · Mobile product by TJH Digital</figcaption>
-        </figure>
+  <header><nav class="shell nav" aria-label="Main navigation">
+    <a class="brand" href="/" aria-label="TJH Digital home"><i aria-hidden="true"></i>TJH<span>Digital</span></a>
+    <div class="nav-links"><a href="#products">Our work</a><a href="#what-we-build">Services</a><a href="#pricing">Pricing</a></div>
+    <a class="pill" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+  </nav></header>
+  <main id="content">
+    <section class="shell hero">
+      <div class="hero-copy">
+        <p class="kicker">Independent software studio</p>
+        <h1>Mobile apps.<br>AI systems.<br><em>Quant platforms.</em></h1>
+        <p class="intro">We design, build, and run software for teams launching a product or changing the way they work.</p>
+        <div class="actions"><a class="pill" href="#contact">Discuss your project <span aria-hidden="true">↗</span></a><a class="under" href="#products">Explore our work ↓</a></div>
       </div>
+      <img class="hero-art" src="assets/studio-loop.jpg" alt="" width="1200" height="900" fetchpriority="high">
     </section>
-
-    <section id="what-we-build"><div class="shell">
-      <h2 class="section-title">What we build for clients</h2>
+    <section id="products"><div class="shell">
+      <h2 class="section-title">Selected work</h2>
+      <div class="card-grid">
+        <article class="card"><div class="poster prayer" aria-hidden="true"><img src="assets/prayerweb-home.jpg" alt="" loading="lazy"><img src="assets/prayerweb-campaigns.jpg" alt="" loading="lazy"></div><h3>PrayerWeb</h3><p>A Catholic prayer community where members share requests, join campaigns, and record the Hail Mary in English or Malayalam.</p><a href="https://theprayerweb.com/">Visit PrayerWeb ↗</a></article>
+        <article class="card"><div class="poster trading" aria-hidden="true"><span>Trading<i>Assist</i></span></div><h3>TradingAssist</h3><p>A market research platform that brings AI-assisted analysis, pattern detection, and technical indicators into a trader’s workflow.</p><a href="https://tradingassist.ai/">Explore TradingAssist ↗</a></article>
+        <article class="card"><div class="poster qqq" aria-hidden="true"><span>QQQ</span></div><h3>OnlyQQQ <small>In development</small></h3><p>A mobile research app focused on QQQ, with signal alerts, quantitative indicators, and a paper-trading account for testing ideas.</p><a href="mailto:contact@tjh-digital.com?subject=OnlyQQQ%20launch%20updates">Ask about OnlyQQQ ↗</a></article>
+      </div>
+    </div></section>
+<section id="what-we-build"><div class="shell">
+      <h2 class="section-title">Engineering services</h2>
       <div class="service-list">
         <article><h3>Mobile apps</h3><p>Launch on iOS and Android with account management, notifications, backend APIs, and a release process your team can maintain.</p></article>
         <article><h3>Applied AI</h3><p>Add a specific capability to your product, such as transcribing multilingual audio. We evaluate models on representative inputs and design for cases where a model is uncertain.</p></article>
@@ -819,41 +47,21 @@
       </div>
     </div></section>
 
-    <section id="products"><div class="shell">
-      <h2 class="section-title">Our products</h2>
-      <div class="card-grid">
-        <article class="card"><h3>PrayerWeb</h3><p>A Catholic prayer community where members share requests, join campaigns, and record the Hail Mary in English or Malayalam.</p><a href="https://theprayerweb.com/">Visit PrayerWeb ↗</a></article>
-        <article class="card"><h3>TradingAssist</h3><p>A market research platform that brings AI-assisted analysis, pattern detection, and technical indicators into a trader’s workflow.</p><a href="https://tradingassist.ai/">Explore TradingAssist ↗</a></article>
-        <article class="card"><h3>OnlyQQQ</h3><p>In development: a mobile research app focused on QQQ, with signal alerts, quantitative indicators, and a paper-trading account for testing ideas.</p><a href="mailto:contact@tjh-digital.com?subject=OnlyQQQ%20launch%20updates">Ask about OnlyQQQ ↗</a></article>
-      </div>
-    </div></section>
-    <!-- ✅ ARCHITECTURE (SANITIZED) -->
-<section id="architecture">
+    <section id="architecture">
   <div class="shell">
-    <div class="section-label">Architecture</div>
+
     <h2 class="section-title">Inside a quant simulation platform</h2>
     <p class="section-subtitle">
-      Every trading strategy has unique technical requirements. We design bespoke,
-      cloud-native simulation architectures that are optimized for performance,
-      reliability, and future scalability.
-    </p>  
+      Explore how market data moves from the IBKR simulation gateway through signal processing, monitoring, and replay.
+    </p>
 
     <div class="arch-card">
-      <div class="arch-badge-row">
-        <div class="arch-pill">IBKR Simulation Gateway</div>
-        <div class="arch-pill">Kafka Event Streams</div>
-        <div class="arch-pill">AI Signal Simulation</div>
-        <div class="arch-pill">Redis Caching</div>
-        <div class="arch-pill">Elasticsearch Logging</div>
-      </div>
-
-      <!-- ✅ LIVE ARCHITECTURE IMAGE -->
-      <div class="arch-placeholder">
-        <img 
-          src="tjh_platform_offering.svg" 
+      <div class="arch-placeholder"><a href="tjh_platform_offering.svg" aria-label="Open the full-size architecture diagram">
+        <img
+          src="tjh_platform_offering.svg"
           alt="TJH Digital Architecture Diagram"
-          style="width:100%; max-width:1000px; margin:0 auto; display:block;"
-        />
+          loading="lazy" width="1100" height="300"
+        /></a>
       </div>
 
       <div class="arch-flow">
@@ -871,15 +79,13 @@
     </div>
   </div>
 </section>
-
-    <!-- ✅ PRICING (SANITIZED) -->
     <section id="pricing">
       <div class="shell">
         <h2 class="section-title">Quant platform pricing</h2>
 
         <div class="pricing-grid">
           <div class="pricing-card featured">
-            <div class="pricing-title">Custom Simulation Platform Setup- Tier 1</div>
+            <div class="pricing-title">Simulation platform setup</div>
             <div class="pricing-price">$3,500<span> one-time</span></div>
             <ul class="pricing-list">
               <li><span>IBKR simulation gateway provisioning</span></li>
@@ -892,7 +98,7 @@
           </div>
 
           <div class="pricing-card">
-            <div class="pricing-title">Tier-1 plus Signal & Automation Session</div>
+            <div class="pricing-title">Setup plus signals &amp; automation</div>
             <div class="pricing-price">$6,500<span> one-time</span></div>
             <ul class="pricing-list">
               <li><span>Discord service integration</span></li>
@@ -952,7 +158,7 @@
                 <input class="input" name="role" aria-label="Role (optional)" placeholder="Role (optional)" />
               </div>
               <textarea class="textarea" name="message" aria-label="Project description" placeholder="Describe your app, AI workflow, or quant platform." required></textarea>
-              <button class="btn-primary" type="submit">Send project inquiry</button>
+              <button class="pill" type="submit">Send project inquiry</button>
               <div class="form-helper">By submitting, you agree to be contacted by TJH Digital.</div>
             </form>
           </div>
@@ -961,11 +167,9 @@
     </section>
 
   </main>
-
-  <!-- ✅ LEGALLY HARDENED FOOTER DISCLAIMER -->
   <footer>
     <div class="shell">
-      <div class="footer-disclaimer">
+      <a class="brand" href="/">TJH<span>Digital</span></a><div class="footer-disclaimer">
         <strong>Regulatory Disclaimer:</strong> TJH Digital is a software engineering and quantitative trading
         infrastructure consulting firm. We do not provide investment advice, trading recommendations,
         portfolio management, or execute trades on behalf of clients. Our quant simulation systems are built strictly for
